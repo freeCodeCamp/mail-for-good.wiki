@@ -1,6 +1,6 @@
 # How to run Mail 4 Good in development mode
 
-_This guide was written for linux-based machines. It will also work with OSX. Deployment on Windows is untested, and the current suggestion is to run Ubuntu in a virtual machine using software such as VirtualBox._
+_This guide was written for linux-based machines. It will also work with OSX, but you'll need to install things differently (e.g. with Brew). Deployment on Windows is untested, and the current suggestion is to run Ubuntu in a virtual machine using software such as VirtualBox._
 
 In development mode, Mail 4 Good has a number of useful utilities:
 
