@@ -53,6 +53,14 @@ GOOGLE_CONSUMER_SECRET= Put your consumer secret key from Google here
 ENCRYPTION_PASSWORD= Put a long random password here, you don't need to remember it yourself
 ```
 
+- We now need to configure the Postgres DB. We'll keep this part as simple as possible, but feel free to setup your own config if you wish.
+
+```
+# Running the command below will let you know your username.
+whoami
+# When you run the command below, enter your username. Answer 'y' when asked to be a superuser.
+sudo -u postgres createuser --interactive
+```
 
 
 ### Help
