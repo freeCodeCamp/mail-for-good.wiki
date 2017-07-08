@@ -10,7 +10,7 @@ In development mode, Mail 4 Good has a number of useful utilities:
 
 ### PREREQUISITES
 
-Your machine should have NPM and Node >=7.4x installed. It will also need Redis and Postgres. A full guide for installing each of these is given below. Before you install any packages, ensure your package list is up to date with:
+Your machine should have NPM and Node >=7.6x installed. It will also need Redis and Postgres. A full guide for installing each of these is given below. Before you install any packages, ensure your package list is up to date with:
 
 ```
 sudo apt-get update
