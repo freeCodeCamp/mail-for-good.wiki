@@ -14,8 +14,11 @@ Your machine should have NPM and Node >=7.4x installed.
 
 ### SETUP
 
-- Clone the repository with `git clone https://github.com/freeCodeCamp/Mail-for-Good.git`.
-- Change into the cloned directory. Install packages with `npm install`.
+- Clone the repository with
+`git clone https://github.com/freeCodeCamp/Mail-for-Good.git`.
+
+- Change into the cloned directory. Install packages.
+`cd Mail-for-Good && npm install`
 
 ### Help
 
