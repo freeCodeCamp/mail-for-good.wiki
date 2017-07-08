@@ -64,6 +64,7 @@ nano .env
 ```
 
 ```
+# EXAMPLE .env FILE
 GOOGLE_CONSUMER_KEY= Put your consumer key from Google here
 GOOGLE_CONSUMER_SECRET= Put your consumer secret key from Google here
 ENCRYPTION_PASSWORD= Put a long random password here, you don't need to remember it yourself
