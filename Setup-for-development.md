@@ -29,6 +29,10 @@ sudo apt-get install -y nodejs
 
 `sudo apt-get install -y redis-server`
 
+##### Postgres
+
+`sudo apt-get install -y postgresql postgresql-contrib`
+
 ### SETUP
 
 - Clone the repository.
