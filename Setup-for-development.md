@@ -22,15 +22,17 @@ Your machine should have NPM and Node >=7.4x installed.
 
 `cd Mail-for-Good && npm install`
 
-- Set up your Google API key with [this guide](https://github.com/freeCodeCamp/Mail-for-Good#preinstallation).
+- Set up your Google API key with [this guide](https://github.com/freeCodeCamp/Mail-for-Good#preinstallation). There are only a few environment variables that need to be changed, these are listed below.
 
-`mv .env.example .env`
+`mv .env.example .env && nano .env`
 
 ```
 GOOGLE_CONSUMER_KEY= Put your consumer key from Google here
 GOOGLE_CONSUMER_SECRET= Put your consumer secret key from Google here
 ENCRYPTION_PASSWORD= Put a long random password here, you don't need to remember it yourself
 ```
+
+
 
 ### Help
 
