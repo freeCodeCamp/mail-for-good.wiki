@@ -43,6 +43,8 @@ sudo apt-get install -y postgresql postgresql-contrib
 
 ### SETUP
 
+*Before you start, run `node -v` and ensure you are using >=7.6x. Check out [node version manager](https://github.com/creationix/nvm) for an easy way to handle this.
+
 - Clone the repository. If you have forked the repo, make sure you clone the fork rather than the link below.
 
 ```
