@@ -103,7 +103,6 @@ createdb mail_for_good
 -- Done! Run the command below then check out http://localhost:8080
 
 ```
-# If you see an error relating to 'relation user does not exist', ignore it. We'll sort this soon.
 npm run dev
 ```
 
