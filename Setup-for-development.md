@@ -103,7 +103,15 @@ sudo -u postgres createuser --interactive --pwprompt
 createdb mail_for_good
 ```
 
--- Done! Run the command below then check out http://localhost:8080
+-- Done! 
+
+Now, currently, there's an [issue relating to login in the development environment](https://github.com/freeCodeCamp/mail-for-good/issues/212). Currently there's a workaround for this. So, run these commands
+
+1. Run `npm run build && npm start`
+2. Click login (which requires Google API keys setup in .env file) and login to the dashboard
+3. Shutdown app in console
+
+Finally, run the command below then check out http://localhost:8080
 
 ```
 npm run dev
